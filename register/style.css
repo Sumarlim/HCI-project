@@ -1,0 +1,155 @@
+:root {
+    --primary: #ffb876;
+    --bg: rgb(251, 250, 249);
+    --brown: rgb(105, 73, 40);
+  }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Merriweather";
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    background-color: var(--primary);
+}
+
+.register {
+    position: relative;
+    max-width: 700px;
+    width: 100%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.register header{
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: 400;
+    text-align: center;
+}
+
+.register .form {
+    margin-top: 30px;
+}
+
+.form .input {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.input label{
+    color: #333;
+
+}
+
+.form .input input{
+    position: relative;
+    margin-top: 8px;
+    height: 50px;
+    width: 100%;
+    outline: none;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #707070;
+    padding: 0 15px;
+}
+
+.form .column {
+    display: flex;
+    column-gap: 15px;
+}
+
+.form :where(.option, .gender){
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+    flex-wrap: wrap;
+}
+
+.form .gender {
+    column-gap: 5px;
+}
+
+.form :where(.gender input, .gender label) {
+    cursor: pointer;
+}
+
+.form .box {
+    margin-top: 20px;
+}
+
+.box h3{
+    color: #333;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
+}
+
+.form button{
+    height: 55px;
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+    margin-top: 25px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: 400;
+    transition: all 0.2s ease;
+    background-color: var(--primary);
+}
+
+.form button:hover{
+    background-color: #f28826;
+}
+
+.gender input{
+    accent-color: var(--primary);
+}
+
+.form-error {
+    margin-top: 1rem;
+    color: red;
+    font-size: 0.8rem;
+    text-align: center;
+    /* display: none; */
+}
+
+/* Media Quaries */
+
+@media (max-width: 1366px) {
+    html {
+      font-size: 75%;
+    }
+  
+}
+
+@media (max-width: 768px) {
+    html {
+      font-size: 62.5%;
+    }
+
+    .form .column{
+        flex-wrap: wrap;
+    }
+
+    .form :where(.option, .gender){
+        row-gap: 15px;
+    }
+
+}
+
+@media (max-width: 450px) {
+    html {
+      font-size: 55%;
+    }
+}

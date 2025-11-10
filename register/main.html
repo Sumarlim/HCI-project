@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAteriNgz</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="../register/style.css" />
+  </head>
+
+  <body>
+    <section class="register">
+        <header>Booking Form</header>
+        <form action="#" class="form" id="registerForm">
+            <div class="input">
+                <label for="Name">Full Name</label>
+                <input type="text" placeholder="Enter Full Name" id="Name">
+            </div>
+            <div class="input">
+                <label for="Email">Email</label>
+                <input type="text" placeholder="Example@gmail.com" id="Email">
+            </div>
+            <div class="column">
+                <div class="input">
+                    <label for="number">Phone Number</label>
+                    <input type="text" placeholder="Enter Phone Number" id="number">
+                </div>
+                <div class="input">
+                    <label for="Birth">Birth Date</label>
+                    <input type="date" placeholder="Enter Birth Date" id="Birth">
+                </div>
+            </div>
+            <div class="box">
+                <h3>Gender</h3>
+                <div class="option">
+                    <div class="gender">
+                        <input type="radio" name="gender" id="male">
+                        <label for="male">Male</label>
+                    </div>
+                    <div class="gender">
+                        <input type="radio" name="gender" id="female">
+                        <label for="female">Female</label>
+                    </div>
+                </div>
+            </div>
+            <div class="input">
+                <label for="address">Address</label>
+                <input type="text" placeholder="Enter street Address" id="address">
+            </div>
+            <p class="form-error" style="display: none;">Error Message</p>
+            <button type="submit" class="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>

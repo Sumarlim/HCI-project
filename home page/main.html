@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAteriNgz</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="../home page/style.css" />
+  </head>
+
+  <body>
+    <!-- navbar -->
+    <nav class="navbar">
+      <a href="#" class="logo"> CAte<span>riNgz</span> </a>
+
+      <div class="navbar-nav">
+        <a href="../home page/main.html" class="home">Home</a>
+        <a href="../product/main.html">Menu</a>
+        <a href="testimon/main.html">Testimoni</a>
+        <a href="about us/main.html">About Us</a>
+      </div>
+
+      <div class="register">
+        <button class="navbar--buttons">
+          <a href="register/main.html" class="navbar--button">Register</a>
+        </button>
+        <a href="#" id="hamburger_menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <!-- navbar -->
+
+    <!-- Hero section -->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1 class="heading">About CAteriNgz:</h1>
+        <h1 class="story">
+          Culinary that has become a go-to forgreat food at events in Jakarta,
+          Bandung, and Malang.
+        </h1>
+
+        <!-- <p class="intro">
+          Our journey began in a small kitchen, and now we're known for creating
+          delicious experiences at all kinds of gatherings. We're all about
+          using the best ingredients. We get our stuff locally and use seasonal
+          items to keep things fresh and sustainable. Our chefs work with local
+          farmers and artisans to bring out the best flavors in every dish.
+        </p> -->
+      </main>
+    </section>
+
+    <!-- Hero section -->
+
+    <!-- Recommendation section -->
+
+    <section class="recommendation">
+      <h2>Recommendation Food</h2>
+      <br />
+      <p>
+        Below are several recommended menu variants that are ready to serve as a
+        meal for your event.
+      </p>
+      <div class="image-container">
+        <div class="image-box">
+          <img src="../img/Nasi Goreng.jpg" alt="Image 1" class="image-slide" />
+          <p>Nasi Goreng</p>
+        </div>
+        <div class="image-box">
+          <img src="../img/ayam geprek.jpg" alt="Image 2" class="image-slide" />
+          <p>Nasi Geprek Matah</p>
+        </div>
+        <div class="image-box">
+          <img src="../img/Pecel.jpg" alt="Image 3" class="image-slide" />
+          <p>Pecel</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recomandation section -->
+
+    <!-- Promotion section -->
+
+    <div class="promotion">
+      <div class="text">
+        <h2>Promo Special!</h2>
+        <p>Get 30% off on selected items. Limited time offer.</p>
+      </div>
+      <div class="image">
+        <div class="photo-box" id="box1">
+          <div class="photo">
+            <img src="../img/mie grg.jpg" alt="Photo 1" />
+            <p>Mie Goreng</p>
+          </div>
+          <div class="photo">
+            <img src="../img/Nasi Liwet.jpeg" alt="Photo 2" />
+            <p>Nasi Liwet</p>
+          </div>
+          <div class="photo">
+            <img src="../img/Sup Buntut.jpeg" alt="Photo 3" />
+            <p>Sup Buntut + Nasi</p>
+          </div>
+          <div class="arrow left-arrow" onclick="prevPhoto('box1')">
+            &#9664;
+          </div>
+          <div class="arrow right-arrow" onclick="nextPhoto('box1')">
+            &#9654;
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promotion section -->
+
+    <!-- footer -->
+
+    <footer>
+      <div class="footer-content">
+        <div class="social-media">
+          <a href="#"><i data-feather="instagram"></i></a>
+          <a href="#"><i data-feather="facebook"></i></a>
+          <a href="#"><i data-feather="twitter"></i></a>
+        </div>
+        <div class="credit">
+          <p>Created by DarrenSUmarlim &copy; 2024</p>
+        </div>
+        <div class="contact-info">
+          <p>Phone: 0812 3456 7890</p>
+          <p>Address: 21 Jalur Sutera, Tangerang</p>
+          <p>Email: CAteriNgz@gmail.com</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- footer -->
+
+    <!-- Icon -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- Javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>

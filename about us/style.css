@@ -1,0 +1,325 @@
+:root {
+    --primary: #ffb876;
+    --bg: #fbfaf9; 
+    --brown: rgb(105, 73, 40);
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+  }
+  
+  body {
+    font-family: "Merriweather";
+    background-color: var(--bg);
+    color: white;
+  }
+  
+  /* navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 7%;
+    background-color: var(--bg);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    transition: background-color 0.3s;
+  }
+
+  .navbar.scrolled {
+    background-color: rgba(
+      105,
+      73,
+      40,
+      0.9
+    ); /* Warna solid atau transparansi berbeda */
+  }
+  
+  .navbar .logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: black;
+  }
+  
+  .navbar .logo span {
+    color: var(--primary);
+  }
+  
+  .navbar .navbar-nav a {
+    color: black;
+    display: inline-block;
+    font-size: 1rem;
+    margin: 0 1rem;
+  }
+  
+  .navbar .navbar-nav a:hover {
+    color: var(--primary);
+  }
+  
+  .navbar .navbar-nav a::after {
+    content: "";
+    display: block;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid var(--primary);
+    transform: scaleX(0);
+    transition: 0.2s linear;
+  }
+  
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(1);
+  }
+  
+  .navbar .navbar-nav .about {
+    color: #FB8C00; /* Active text color */
+  }
+  
+  .register {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Gap between button and icon */
+  }
+  
+  .navbar .navbar--button {
+    font-family: "Merriweather";
+    font-size: 1.1rem;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+  }
+  
+  .navbar .navbar--buttons {
+    padding: 0.5rem 1.3rem;
+    background-color: var(--primary);
+    border: none;
+    outline: none;
+    border-radius: 2rem;
+    -webkit-border-radius: 2rem;
+    -moz-border-radius: 2rem;
+    -ms-border-radius: 2rem;
+    -o-border-radius: 2rem;
+    transition: 0.2 s;
+  }
+  
+  .navbar .navbar--buttons:hover {
+    transform: scale(1.2);
+  }
+  
+  .navbar .navbar--buttons:hover a{
+    color: white;
+  }
+  
+  .navbar .register a {
+    color: black;
+  }
+  
+  #hamburger_menu {
+    display: none;
+  }
+
+  /* about us */
+  .container{
+    min-height: 70vh;
+    color: black;
+    align-items: center;
+  }
+  .container .heading{
+    width: 100%;
+    margin: 120px 20px 50px;
+    text-align: center;
+  }
+
+  .container h1{
+    margin-bottom: 50px;
+  }
+
+  .wrapper {
+    width: 85%;
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .content{
+    width: 50%;
+    margin: 0px 25px;
+  }
+
+  .content h2 {
+    font-size: 30px;
+  }
+
+  .content p {
+    font-size: 19px;
+    font-weight: 100;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+
+  .content .button {
+    background-color: var(--primary);
+    color: black;
+    position: relative;
+    margin-top: 30px;
+    text-decoration: none;
+    border-radius: 2rem;
+    font-size: 19px;
+    padding: 13px 16px;
+    display: inline-block;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.2 s;
+  }
+
+  .content .button:hover {
+    transform: scale(1.2);
+    color: white;
+  }
+  
+  /* .content .buttons a:hover {
+    color: white;
+  } */
+
+  .image {
+    width: 50%;
+  }
+
+  .image img{
+    width: 100%;
+    height: auto;
+  }
+
+  /* about us */
+
+  /* footer */
+  footer {
+    font-weight: 100;
+    background-color: var(--brown);
+    color: white;
+    padding: 20px 0;
+  }
+  
+  footer .footer-content a {
+    color: white;
+  }
+  
+  footer .credit p {
+    font-size: 0.8rem;
+  }
+  
+  footer .social-media a:hover {
+    color: var(--primary);
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 10px;
+  }
+  
+  .contact-info p {
+    margin: 7px 0; /* Jarak antara baris teks */
+  }
+  /* footer */
+  
+  /* Media Quaries */
+  
+  /* laptop */
+  @media (max-width: 1366px) {
+    html {
+      font-size: 75%;
+    }
+  }
+  
+  /* tablet */
+  @media (max-width: 768px) {
+    html {
+      font-size: 62.5%;
+    }
+  
+    #hamburger_menu {
+      display: inline-block;
+    }
+  
+    .navbar .navbar-nav {
+      position: absolute;
+      top: 100%;
+      right: -100%;
+      background-color: black;
+      width: 30rem;
+      height: 100vh;
+      transition: 0.3s;
+    }
+  
+    .navbar .navbar-nav.active {
+      right: 0;
+    }
+  
+    .navbar .navbar-nav a {
+      color: var(--bg);
+      display: block;
+      margin: 1.5rem;
+      padding: 0.5rem;
+      font-size: 2rem;
+    }
+  
+    .navbar .navbar-nav a::after {
+      transform-origin: 0 0;
+    }
+  
+    .navbar .navbar-nav a:hover::after {
+      transform: scaleX(0.4);
+    }
+  
+    .wrapper{
+      flex-direction: column;
+      margin-top: 0px;
+    }
+
+    .content .heading h1{
+      font-size: 40px;
+    }
+
+    .image {
+      width: 50%;
+      margin-top: 20px;
+    }
+
+    .content h2{
+      font-size: 25px;
+    }
+
+    .content .button{
+      font-size: 16px;
+      padding: 12px 14px;
+    }
+  
+  
+  }
+  
+  /* mobile */
+  @media (max-width: 450px) {
+    html {
+      font-size: 55%;
+    }
+  }
+  
+  
+  
+  /* Home page */
+  
+  img{
+    width: 100%;
+  }
